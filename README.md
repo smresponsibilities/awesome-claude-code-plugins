@@ -378,6 +378,8 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [Synder Importer MCP](https://github.com/SynderAccounting/gl-importer-plugin) — Official Synder plugin. Import CSV/XLSX accounting data into QuickBooks Online or Xero via the [Synder Importer API](https://importer.synder.com). 19 MCP tools covering imports, field mapping rules, post-import rules, and entity discovery. Bundles the `gl-importer` agent skill.
 - [AgentIQ / MoltAd](https://github.com/chrisgu/agentiq-mcp) — Publisher MCP: list placements, `deliver_ad`, earn credits. https://moltad.net/publishers · https://moltad.net/mcp
 
+- [DIYPets](https://github.com/smresponsibilities/diypets) — Desktop mascot engine for coding agents: MCP server with `react_pet`, `say`, `create_pet_from_svg`, `spawn_pet`, `drop_ball`, `set_follow_cursor`, `list_herd`, plus one-click Claude Code & Cursor lifecycle hooks (`diypets hooks install all`) and a standalone `diypets-mcp` skill.
+
 ### Thinking & Knowledge Management
 - [thinking-tree](https://github.com/CoralLips/thinking-tree)
 
